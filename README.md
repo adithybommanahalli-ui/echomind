@@ -2,6 +2,12 @@
 
 EchoMind is an organizational memory project with a FastAPI service for incidents, queries and analytics, plus a Next.js dashboard. Both applications share the repository root.
 
+## Illustrated walkthrough
+
+[![Query incident memory through the API](docs/walkthrough.gif)](https://raw.githubusercontent.com/adithybommanahalli-ui/echomind/main/docs/walkthrough.mp4)
+
+[Download the 12-second video with sound (MP4)](https://raw.githubusercontent.com/adithybommanahalli-ui/echomind/main/docs/walkthrough.mp4)
+
 ## Start the API
 
 Run MongoDB locally or configure a separate development database. From the repository root, create a Python virtual environment with `python -m venv .venv`. Activate it with `.venv\Scripts\Activate.ps1` in PowerShell or `source .venv/bin/activate` in Bash on macOS or Linux.
